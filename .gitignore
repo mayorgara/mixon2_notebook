@@ -1,0 +1,30 @@
+# OS / editor
+desktop.ini
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+
+# Runtime state
+jobs/
+logs/
+output/
+tmp/
+runner/current.jsx
+
+# Local app state
+config/settings.json
+config/refs.txt
+config/refs_from_ui.txt
+config/app_ui_defaults.json
+config/clips_manifest.csv
+
+# Keep template/config examples versioned
+!config/settings.example.json
+!config/clips_manifest.example.csv

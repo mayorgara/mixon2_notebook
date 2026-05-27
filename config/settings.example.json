@@ -1,0 +1,17 @@
+﻿{
+    "analysis_dir":  "F:/Mixon/04 ABRIL/2804/ANALISIS",
+    "fase2_transcriptor_script":  "F:/mixon2_notebook/AUTOMATIZACION/fase 2/transcriptor_mixon_lote.py",
+    "python_executable":  "python",
+    "run_fase2_before_pipeline":  true,
+    "anthropic_model":  "claude-sonnet-4-20250514",
+    "anthropic_max_tokens":  8192,
+    "anthropic_temperature":  0.2,
+    "default_fps":  60,
+    "jobs_pending_dir":  "F:/mixon2_notebook/jobs/pending",
+    "jobs_done_dir":  "F:/mixon2_notebook/jobs/done",
+    "jobs_error_dir":  "F:/mixon2_notebook/jobs/error",
+    "output_dir":  "F:/mixon2_notebook/output",
+    "logs_dir":  "F:/mixon2_notebook/logs",
+    "prompt_template":  "F:/mixon2_notebook/templates/claude_prompt_legacy.md",
+    "claude_output_mode":  "direct_jsx"
+}

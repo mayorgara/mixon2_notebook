@@ -1,0 +1,272 @@
+# ─── VOCABULARIO PARA WHISPER ─────────────────────────────────────
+# Agregá o sacá palabras como quieras, una por línea o separadas por coma.
+# Las líneas que empiezan con # son comentarios y se ignoran.
+# Este archivo se lee automáticamente al transcribir.
+
+# ═══ CLUBES ARGENTINOS + MODISMOS ═══
+
+# Boca Juniors
+Boca, Boca Juniors, bostero, bosteros, xeneize, xeneizes, la Bombonera, la Doce, la mitad más uno,
+
+# River Plate
+River, River Plate, gallina, gallinas, millonario, millonarios, el Monumental, el Millo, Núñez,
+
+# Racing
+Racing, Racing Club, la Academia, académico, académicos, racinguista, racinguistas, el Cilindro,
+
+# Independiente
+Independiente, el Rojo, diablos rojos, el Rey de Copas,
+
+# San Lorenzo
+San Lorenzo, el Ciclón, cuervo, cuervos, azulgrana, Boedo,
+
+# Huracán
+Huracán, el Globo, globito, quemero, quemeros, Parque Patricios,
+
+# Vélez
+Vélez, Vélez Sarsfield, el Fortín, fortinero, fortineros, Liniers,
+
+# Talleres
+Talleres, la T, matador, matadores, albiazul,
+
+# Belgrano
+Belgrano, el Pirata, piratas, celeste,
+
+# Newell's
+Newell's, Newell's Old Boys, la Lepra, leproso, leprosos, rojinegro,
+
+# Rosario Central
+Rosario Central, Central, canalla, canallas, el canaya,
+
+# Estudiantes
+Estudiantes, Estudiantes de La Plata, el Pincha, pincharrata, pincharratas,
+
+# Gimnasia
+Gimnasia, Gimnasia y Esgrima, el Lobo, tripero, triperos, el Bosque,
+
+# Colón
+Colón, el Sabalero, sabalero, sabaleros,
+
+# Unión
+Unión, Unión de Santa Fe, el Tatengue, tatengue,
+
+# Otros clubes argentinos
+Godoy Cruz, el Tomba, tombino,
+Banfield, el Taladro,
+Lanús, el Granate,
+Defensa y Justicia, el Halcón,
+Argentinos Juniors, el Bicho, Argentinos,
+Arsenal, Arsenal de Sarandí,
+Tigre, el Matador de Victoria,
+Platense, el Calamar,
+Barracas Central, Barracas,
+Instituto, la Gloria,
+Sarmiento, Sarmiento de Junín,
+Central Córdoba, Central Córdoba de Santiago,
+Atlético Tucumán, el Decano,
+Aldosivi, el Tiburón,
+Riestra, Deportivo Riestra,
+
+# ═══ CLUBES EUROPEOS + MODISMOS ═══
+
+# España
+Real Madrid, Madrid, merengue, merengues, el Bernabéu, la Casa Blanca, vikingo,
+Barcelona, Barça, Barca, culé, culés, blaugrana, el Camp Nou, el Barça,
+Atlético de Madrid, Atlético, Atleti, colchonero, colchoneros, el Cholo,
+Sevilla, Betis, Real Sociedad, Athletic Bilbao, Valencia, Villarreal, el Submarino Amarillo,
+Girona, Celta de Vigo,
+
+# Inglaterra
+Manchester City, City, el City, ciudadano, ciudadanos, sky blue,
+Manchester United, United, el United, diablos rojos, Old Trafford,
+Liverpool, los Reds, Anfield,
+Chelsea, los Blues, Stamford Bridge,
+Arsenal, los Gunners, el Arsenal de Londres,
+Tottenham, Spurs,
+Aston Villa, Newcastle, West Ham, Brighton, Everton, Nottingham Forest,
+
+# Italia
+Juventus, Juve, la Vecchia Signora, bianconero,
+Milan, AC Milan, rossonero, rossoneri, San Siro,
+Inter, Inter de Milán, nerazzurri,
+Napoli, Nápoles, Roma, AS Roma, Lazio, Fiorentina, Atalanta, Bologna,
+
+# Alemania
+Bayern, Bayern Múnich, Bayern Munich, bávaro, los bávaros,
+Borussia Dortmund, Dortmund, BVB, el Muro Amarillo,
+Bayer Leverkusen, Leverkusen, Leipzig, RB Leipzig,
+
+# Francia
+PSG, Paris Saint-Germain, parisinos,
+Marsella, Olympique de Marsella, Lyon, Mónaco, Lille,
+
+# Portugal
+Benfica, Porto, Sporting, Sporting de Lisboa,
+
+# Otros
+Ajax, Feyenoord, Celtic, Rangers, Galatasaray, Fenerbahçe,
+
+# ═══ JUGADORES ACTUALES Y RECIENTES ═══
+
+# Argentina / Boca
+Cavani, Edinson Cavani, Merentiel, Miguel Merentiel, Zenón, Kevin Zenón,
+Medina, Cristian Medina, Advíncula, Luis Advíncula, Romero, Chiquito Romero,
+Barco, Valentín Barco, Pol Fernández, Equi Fernández, Lautaro Blanco,
+Rojo, Marcos Rojo, Langoni, Luca Langoni, Fabra, Frank Fabra,
+Benedetto, Pipa Benedetto, Janson, Vázquez,
+
+# Argentina / River
+Borja, Miguel Borja, Solari, Pablo Solari, Echeverri, Claudio Echeverri,
+Bareiro, Adam Bareiro, Kranevitter, Matías Kranevitter, Lanzini, Manuel Lanzini,
+Armani, Franco Armani, De La Cruz, Nicolás De La Cruz, Palavecino,
+Nacho Fernández, Mammana, González Pirez, Aliendro,
+
+# Argentina / Racing
+Maravilla Martínez, Roger Martínez, Almendra, Agustín Almendra,
+Nardoni, Facundo Mura, Gabriel Hauche, Johan Carbonero,
+
+# Argentina / Independiente
+Cauteruccio, Ávalos, Benegas, Blanco,
+
+# Selección Argentina
+Messi, Lionel Messi, Leo Messi, la Pulga, el GOAT,
+Di María, Ángel Di María, Fideo,
+Lautaro Martínez, el Toro, Lautaro,
+Julián Álvarez, la Araña, Julián,
+Enzo Fernández, Enzo, Mac Allister, Alexis Mac Allister,
+Cuti Romero, Cristian Romero, Lo Celso, Giovani Lo Celso,
+Dibu Martínez, Emiliano Martínez, Dibu,
+Otamendi, Nicolás Otamendi, Tagliafico, Nicolás Tagliafico,
+Molina, Nahuel Molina, Montiel, Gonzalo Montiel,
+Dybala, Paulo Dybala, la Joya,
+Paredes, Leandro Paredes, Garnacho, Alejandro Garnacho,
+Carboni, Valentín Carboni, Nico González, Nicolás González,
+Colidio, Facundo Colidio, Palacios, Exequiel Palacios,
+Álvarez, Thiago Almada, Almada,
+
+# Estrellas mundiales
+Cristiano Ronaldo, Cristiano, CR7, Mbappé, Kylian Mbappé,
+Haaland, Erling Haaland, Vinicius, Vinicius Junior, Vini Jr,
+Bellingham, Jude Bellingham, Rodri, Rodrigo Hernández,
+Salah, Mohamed Salah, De Bruyne, Kevin De Bruyne,
+Neymar, Neymar Jr, Lewandowski, Robert Lewandowski,
+Kane, Harry Kane, Saka, Bukayo Saka,
+Pedri, Gavi, Lamine Yamal, Yamal,
+Modric, Luka Modric, Kroos, Toni Kroos,
+Valverde, Fede Valverde, Tchouaméni,
+Osimhen, Victor Osimhen, Kvaratskhelia, Kvara,
+Palmer, Cole Palmer, Foden, Phil Foden,
+Son, Heung-min Son, Szoboszlai,
+Wirtz, Florian Wirtz, Musiala, Jamal Musiala,
+Griezmann, Antoine Griezmann,
+
+# Leyendas recientes
+Maradona, Diego, el Diego, el Diez, D10S,
+Riquelme, Román, Juan Román Riquelme,
+Agüero, el Kun, Kun Agüero,
+Batistuta, Batigol, Zanetti, Javier Zanetti, el Pupi,
+Tevez, Carlitos Tevez, el Apache,
+Gallardo, el Muñeco, Marcelo Gallardo,
+
+# ═══ ENTRENADORES ═══
+
+# Argentina
+Gallardo, Marcelo Gallardo, el Muñeco,
+Almirón, Diego Almirón, Martínez, Diego Martínez,
+Gago, Fernando Gago, Pintita,
+Demichelis, Martín Demichelis, Micho,
+Gareca, Ricardo Gareca, el Tigre Gareca,
+Scaloni, Lionel Scaloni, Bielsa, Marcelo Bielsa, el Loco Bielsa,
+Simeone, Diego Simeone, el Cholo, Pochettino, Mauricio Pochettino, Poch,
+Sampaoli, Jorge Sampaoli, Coudet, Eduardo Coudet, el Chacho,
+Heinze, Gabriel Heinze, Zielinski, Ricardo Zielinski, el Ruso Zielinski,
+Crespo, Hernán Crespo, Vaccari, Alfaro, Gustavo Alfaro,
+Russo, Miguel Ángel Russo, Quinteros, Gustavo Quinteros,
+Domínguez, Julio Vaccari, Osella, Dabove,
+
+# Internacionales
+Guardiola, Pep Guardiola, Ancelotti, Carlo Ancelotti,
+Klopp, Jürgen Klopp, Mourinho, José Mourinho, Mou,
+Xavi, Xavi Hernández, Flick, Hansi Flick,
+Arteta, Mikel Arteta, ten Hag, Erik ten Hag,
+Nagelsmann, Julian Nagelsmann, Tuchel, Thomas Tuchel,
+Inzaghi, Simone Inzaghi, Allegri, Massimiliano Allegri,
+Emery, Unai Emery, De Zerbi, Roberto De Zerbi,
+Deschamps, Didier Deschamps, Luis Enrique, Olise
+
+# ═══ TERMINOLOGÍA FUTBOLERA ═══
+
+# Jugadas y acciones
+gambeta, gambetear, gambeteó, caño, caños, rabona, sombrero, sombrerito,
+medialunar, chilena, tijera, volea, remate, cabezazo, zurdazo, derechazo,
+pase filtrado, pase largo, pared, triangulación, centro, córner, tiro libre,
+penal, penalti, penales, definición por penales, la tanda,
+gol, golazo, golear, goleada, doblete, hat trick, triplete,
+asistencia, asistir, habilitación, habilitar, enganche, media punta,
+dribling, regate, amague, finta, pisada, recorte, bicicleta,
+quite, barrida, tackle, entrada, cruce, achique, cierre, despeje,
+atajada, atajadón, tapar, tapada, palo, travesaño, poste, larguero,
+offside, fuera de juego, posición adelantada, VAR, línea,
+tiro de esquina, saque de arco, saque lateral,
+
+# Posiciones
+arquero, golero, uno, lateral, zaguero, central, stopper, líbero,
+volante, mediocampista, cinco, ocho, diez, enganche, interior,
+extremo, wing, puntero, delantero, centrodelantero, nueve, falso nueve,
+media punta, segundo delantero, referencia de área,
+
+# Táctica y formación
+línea de tres, línea de cuatro, línea de cinco,
+presión alta, presión baja, bloque bajo, bloque alto,
+contraataque, contragolpe, transición, salida, posesión,
+juego directo, juego asociado, pelota parada, estrategia,
+repliegue, marca personal, zona, hombre a hombre,
+
+# Competiciones
+Libertadores, Copa Libertadores, Sudamericana, Copa Sudamericana,
+Superliga, Liga Profesional, Copa Argentina, Copa de la Liga,
+Supercopa, Trofeo de Campeones, Recopa,
+Champions, Champions League, la Orejona, la Champions,
+Europa League, Conference League,
+Mundial, Copa del Mundo, Copa América, Eliminatorias,
+Premier League, la Premier, La Liga, Serie A, Bundesliga, Ligue 1,
+
+# Situaciones de juego
+descenso, ascenso, promoción, clasificación, eliminación,
+fase de grupos, octavos, cuartos, semifinal, final,
+ida, vuelta, global, alargue, prórroga, tiempo suplementario,
+lesión, lesionado, expulsión, expulsado, amarilla, roja, tarjeta,
+suspendido, suspensión, fecha, jornada, clásico, superclásico,
+
+# Arbitraje
+árbitro, referí, juez, línea, línesman, cuarto árbitro,
+cobró, cobrar, sancionó, sancionar, pitar, pitó,
+mano, falta, infracción, simulación, plancha, codazo,
+
+# ═══ JERGA ARGENTINA DE OPINIÓN / STREAMING ═══
+
+# Expresiones comunes
+crack, cracks, figura, figurita, figurón,
+muerto, mufa, mufasa, muerto de hambre, pecho frío, tibio,
+picante, picantísimo, polémico, bardo, bardear, bardeó,
+banco, bancó, bancar, te banco, lo banco,
+manija, meter manija, hype, hypear,
+facha, fachero, crack, groso, grosso, capo, capoeira,
+malísimo, horrible, desastre, impresentable, vergüenza,
+genio, genial, espectacular, tremendo, terrible, bestial, animal,
+gol de la vida, jugada de la fecha, golazo del año,
+se fue al pasto, la rompió, la descosió, la rajó,
+la clavó, clavó un golazo, la puso, la metió,
+se comió los mocos, se la comió, se durmió,
+entregó, entregaron, vendido, vendidos, arreglado,
+robo, afano, afanaron, nos robaron, choreado,
+aguante, dale, vamos, vamooo, vení, tomá, mirá,
+posta, de una, al toque, re, recontra, remil,
+flashear, flasheó, flash, delirio, delirante,
+rata, rateada, ratear, cagón, cagones,
+humo, meter humo, vender humo, chamuyo, chamuyero,
+rosquear, rosca, rosquero, opereta, operación,
+hincha, hinchada, barra, barra brava, tribunero,
+dirigente, presidente, manager, representante, empresario,
+pase, transferencia, refuerzo, incorporación, préstamo, cláusula,
+Giro Perfecto,
